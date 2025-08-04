@@ -1,0 +1,1 @@
+ C:\\Users\\ThinkPad\\AndroidStudioProjects\\Pokemon\\.dart_tool\\flutter_build\\4585ca7f94bfa993fb264866860d2a6f\\native_assets.json: 

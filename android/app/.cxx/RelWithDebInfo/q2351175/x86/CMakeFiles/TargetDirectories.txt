@@ -1,0 +1,2 @@
+C:/Users/ThinkPad/AndroidStudioProjects/Pokemon/android/app/.cxx/RelWithDebInfo/q2351175/x86/CMakeFiles/edit_cache.dir
+C:/Users/ThinkPad/AndroidStudioProjects/Pokemon/android/app/.cxx/RelWithDebInfo/q2351175/x86/CMakeFiles/rebuild_cache.dir
